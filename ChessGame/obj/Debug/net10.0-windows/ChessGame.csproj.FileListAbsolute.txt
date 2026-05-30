@@ -1,0 +1,14 @@
+C:\Users\lapto\source\repos\ChessGame\ChessGame\bin\Debug\net10.0-windows\ChessGame.exe
+C:\Users\lapto\source\repos\ChessGame\ChessGame\bin\Debug\net10.0-windows\ChessGame.deps.json
+C:\Users\lapto\source\repos\ChessGame\ChessGame\bin\Debug\net10.0-windows\ChessGame.runtimeconfig.json
+C:\Users\lapto\source\repos\ChessGame\ChessGame\bin\Debug\net10.0-windows\ChessGame.dll
+C:\Users\lapto\source\repos\ChessGame\ChessGame\bin\Debug\net10.0-windows\ChessGame.pdb
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.AssemblyInfoInputs.cache
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.AssemblyInfo.cs
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.csproj.CoreCompileInputs.cache
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.dll
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\refint\ChessGame.dll
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.pdb
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ChessGame.genruntimeconfig.cache
+C:\Users\lapto\source\repos\ChessGame\ChessGame\obj\Debug\net10.0-windows\ref\ChessGame.dll

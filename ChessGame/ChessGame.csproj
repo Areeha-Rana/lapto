@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Users\lapto\Documents\6th Semester\New folder %282%29\ChessGame.cs" Link="ChessGame.cs" />
+    <Compile Include="C:\Users\lapto\Documents\6th Semester\New folder %282%29\Program.cs" Link="Program.cs" />
+  </ItemGroup>
+
+</Project>
